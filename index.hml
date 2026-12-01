@@ -1,0 +1,71 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Favorite Things</title>
+</head>
+
+<body>
+
+    <header>
+        <h1>My Favorite Things</h1>
+        <p>Welcome to my personal website! Here are some things I enjoy in life.</p>
+    </header>
+
+    <main>
+        <section>
+            <h2>My Favorite Activities</h2>
+            <ul>
+                <li>Listening to music</li>
+                <li>Traveling to new places</li>
+                <li>Taking photographs</li>
+                <li>Playing sports</li>
+            </ul>
+        </section>
+
+        <section>
+            <h2>My Favorite Places</h2>
+
+            <figure>
+                <img src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e?w=800"
+                     alt="Beautiful tropical beach with blue ocean water and white sand"
+                     width="400">
+                <figcaption>A peaceful beach where I can relax.</figcaption>
+            </figure>
+
+            <figure>
+                <img src="https://images.unsplash.com/photo-1519608487953-e999c86e7455?w=800"
+                     alt="Mountain landscape under a beautiful starry night sky"
+                     width="400">
+                <figcaption>Beautiful mountains and nature.</figcaption>
+            </figure>
+
+            <figure>
+                <img src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?w=800"
+                     alt="Scenic green landscape with mountains and a winding road"
+                     width="400">
+                <figcaption>Exploring new places and enjoying nature.</figcaption>
+            </figure>
+        </section>
+
+        <section>
+            <h2>My Favorite Website</h2>
+            <p>
+                I enjoy discovering beautiful photographs and creative ideas.
+                Visit
+                <a href="https://unsplash.com/" target="_blank" rel="noopener noreferrer">
+                    Unsplash
+                </a>
+                to explore amazing photography.
+            </p>
+        </section>
+    </main>
+
+    <footer>
+        <p>Created for my HTML5 Final Project.</p>
+    </footer>
+
+</body>
+</html>
